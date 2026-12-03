@@ -1,5 +1,6 @@
 {
-  "name": "project-frontend",
+  "homepage": "https://lamiaeaneflous-stack.github.io/devOps",
+  "name": "devops",
   "version": "0.1.0",
   "private": true,
   "dependencies": {
